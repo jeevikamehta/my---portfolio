@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeevika | Portfolio</title>
+<style>
+:root{--blue:#7b83d6;--light-blue:#f0efff;--orange:#e6a6b8;--dark:#303247;--grey:#74758a}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,sans-serif;background:#faf9ff;color:var(--dark)}
+header{background:linear-gradient(110deg,#858bdc,#a6b8ef);padding:17px 8%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;box-shadow:0 5px 18px #e1e3f5}
+.logo{color:white;font-size:23px;font-weight:bold;text-decoration:none;letter-spacing:1px}
+.logo span{color:#ffb08f}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;padding:9px 15px;border-radius:22px;font-weight:bold;transition:.25s}
+nav a:hover,nav a:focus{color:var(--blue);background:white;outline:none}
+.home{position:relative;overflow:hidden;padding:75px 10% 140px;background:linear-gradient(120deg,#f0efff,#fff7fa 70%);display:flex;align-items:center;justify-content:space-between;gap:40px}
+.home-text{max-width:650px;position:relative;z-index:2}
+.home h1{font-size:42px;margin:8px 0}.orange{color:var(--orange)}
+.home p{color:var(--grey);font-size:18px;max-width:600px;line-height:1.6}
+.button{display:inline-block;background:var(--blue);color:white;padding:12px 20px;margin:12px 8px 0 0;border-radius:8px;text-decoration:none;transition:.25s}
+.button:hover{background:var(--orange);transform:translateY(-3px)}
+.profile-circle{width:205px;height:205px;min-width:205px;border-radius:50%;background:linear-gradient(145deg,#e7e9ff,#c8d7f8);border:8px solid white;box-shadow:0 10px 28px #e0e3f5;position:relative;display:flex;justify-content:center;align-items:flex-end;overflow:hidden;z-index:2}
+.profile-head{position:absolute;top:38px;width:58px;height:58px;background:white;border-radius:50%}
+.profile-body{width:135px;height:88px;background:white;border-radius:70px 70px 0 0}
+.wave{position:absolute;bottom:-2px;left:0;width:100%;height:100px;z-index:1}
+main{max-width:1100px;margin:auto;padding:25px}section{margin:55px 0}h2{font-size:30px}section h2 span{color:var(--orange)}
+.about-box{background:white;padding:25px;border-left:5px solid var(--orange);border-radius:10px;box-shadow:0 4px 14px #e8e7f2}
+.about-box p{color:var(--grey);line-height:1.7}
+.skills,.projects{display:flex;flex-wrap:wrap;gap:18px}
+.skill,.project{background:white;padding:22px;border-radius:12px;box-shadow:0 4px 14px #e8e7f2;transition:.25s}
+.skill{flex:1;min-width:180px;text-align:center;border-bottom:4px solid var(--blue);cursor:pointer}
+.skill:hover,.skill:focus{transform:translateY(-7px);box-shadow:0 10px 22px #dcdff3;outline:none}
+.skill h3,.project h3{color:var(--blue);margin-bottom:5px}.skill p,.project p{color:var(--grey)}
+.project{flex:1;min-width:260px;border:1px solid #e7e5f2}.project:hover{transform:translateY(-5px);box-shadow:0 10px 22px #dcdff3}
+.tag{display:inline-block;background:var(--light-blue);color:var(--blue);padding:5px 10px;margin:3px;border-radius:20px;font-size:13px}
+.contact-area{display:flex;flex-wrap:wrap;gap:20px}.contact-info,form{flex:1;min-width:260px;padding:25px;border-radius:12px}
+.contact-info{background:var(--blue);color:white}.contact-info p{line-height:1.6}
+form{background:white;box-shadow:0 4px 14px #e8e7f2}
+input,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #e1dfef;border-radius:7px;font:inherit}
+textarea{height:130px;resize:vertical}input:focus,textarea:focus{outline:2px solid var(--blue)}
+button{background:var(--dark);color:white;border:0;padding:13px 22px;border-radius:7px;cursor:pointer;font-size:16px}
+button:hover{background:var(--orange)}#message{color:var(--blue);font-weight:bold}
+footer{background:#eeedfb;color:var(--grey);text-align:center;padding:22px}footer a{color:var(--blue);text-decoration:none}
+@media(max-width:650px){header{flex-direction:column;gap:12px}nav a{padding:8px 10px;font-size:14px}.home{padding:55px 8% 120px;flex-direction:column-reverse;text-align:center}.profile-circle{width:155px;height:155px;min-width:155px}.profile-head{top:27px;width:45px;height:45px}.profile-body{width:105px;height:68px}.home h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header id="home">
+<a href="#home" class="logo">JEEVIKA<span>.</span></a>
+<nav><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</header>
+<div class="home">
+<div class="home-text">
+<p>HELLO, WELCOME TO MY PORTFOLIO</p>
+<h1>Hi, I'm Jeevika <span class="orange">Mehta.</span></h1>
+<h2>Front-End Developer</h2>
+<p>I'm a Computer Science student who enjoys creating clean, simple and user-friendly websites. I love learning new technologies and building practical projects.</p>
+<a href="#projects" class="button">View My Projects</a><a href="#contact" class="button">Contact Me</a>
+</div>
+<div class="profile-circle" role="img" aria-label="Simple default profile illustration"><div class="profile-head"></div><div class="profile-body"></div></div>
+<svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path fill="#f7f9ff" d="M0,55 C220,115 420,10 700,55 S1120,120 1440,35 L1440,120 L0,120 Z"></path></svg>
+</div>
+<main>
+<section id="about"><h2>About <span>Me</span></h2><div class="about-box"><p>I'm Jeevika, a Computer Science student interested in front-end development and programming. I enjoy learning through projects, improving my coding skills and creating websites that are easy to use.</p></div></section>
+<section id="skills"><h2>My <span>Skills</span></h2><div class="skills"><div class="skill" tabindex="0"><h3>HTML</h3><p>Webpage structure</p></div><div class="skill" tabindex="0"><h3>CSS</h3><p>Webpage styling</p></div><div class="skill" tabindex="0"><h3>Java</h3><p>Programming and OOP</p></div><div class="skill" tabindex="0"><h3>C Programming</h3><p>Programming basics</p></div></div></section>
+<section id="projects"><h2>My <span>Projects</span></h2><div class="projects"><div class="project"><h3>Personal Portfolio</h3><p>A personal website to introduce myself and display my skills and projects.</p><span class="tag">HTML</span><span class="tag">CSS</span></div><div class="project"><h3>Smart Parking System</h3><p>A system concept that helps drivers find nearby parking spaces and check availability, distance and price.</p><span class="tag">Web Development</span><span class="tag">Smart Mobility</span></div></div></section>
+<section id="contact"><h2>Contact <span>Me</span></h2><p>Feel free to get in touch with me.</p><div class="contact-area"><div class="contact-info"><h3>Let's Connect!</h3><p>Have a question, project idea or opportunity? Send me a message.</p><p><b>Location:</b> India</p><p><b>Interest:</b> Front-End Development</p></div><form id="contactForm"><input type="text" placeholder="Your Name" required><input type="email" placeholder="Your Email" required><input type="text" placeholder="Subject" required><textarea placeholder="Your Message" required></textarea><button type="submit">Send Message</button><p id="message"></p></form></div></section>
+</main>
+<footer>© 2026 Jeevika Mehta | <a href="#home">Back to Top ↑</a></footer>
+<script>
+document.getElementById("contactForm").addEventListener("submit",function(event){event.preventDefault();document.getElementById("message").textContent="Thank you! Your message has been entered.";this.reset();});
+</script>
+</body>
+</html>
